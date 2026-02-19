@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_presil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_08b_presil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 475784,
+  "files": [
+    "44.png",
+    "estrella.jpg",
+    "estrella.mp3",
+    "favicon.ico",
+    "fuego-resized.jpg",
+    "fuego.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "lluvia-resized.jpg",
+    "lluvia.mp3",
+    "nieve-resized.jpg",
+    "nieve.mp3",
+    "prelit_08b_presil.jclic",
+    "prelit_08b_presil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "rayo-resized.jpg",
+    "rayo.mp3",
+    "viento-resized.jpg",
+    "viento.mp3"
+  ]
+}
